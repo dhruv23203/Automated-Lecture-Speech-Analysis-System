@@ -1,0 +1,8 @@
+openai-whisper>=20231117
+librosa>=0.10.1
+numpy>=1.24.0
+soundfile>=0.12.1
+ffmpeg-python>=0.2.0
+flask>=2.3.0
+werkzeug>=2.3.0
+
